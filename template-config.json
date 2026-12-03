@@ -120,7 +120,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "mariadb:11.8.9"
+        "image": "mariadb:11.8.10"
       },
       "variables": {
         "MARIADB_ROOT_PASSWORD": {
