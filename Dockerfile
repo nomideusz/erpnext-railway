@@ -2,7 +2,7 @@
 # break every deploy of this template at once. Bump deliberately; the entrypoint
 # backs up and migrates the site on the first boot of a new version. Release tags are
 # rebuilt in place (with newer Frappe), so the digest pins the image that was tested.
-FROM frappe/erpnext:v16.63.0@sha256:d31ab07d6642c6e4516daf3e0cb20fc23f833b3173c2426e3026f05a27c04e2b
+FROM frappe/erpnext:v16.64.0@sha256:12344f66d69c50183c6873a2cd0a20f0377b9e3945fde724e958a3ee43cb0fde
 
 # More Frappe apps, built into the image the way frappe_docker does it. FRAPPE_APPS
 # is a service variable (Railway passes it as a build arg): the Frappe HR template
